@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ed353de6-4678-44a2-93ea-a58167273d86" name="Changes" comment="backend updated">
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/firat-gold-back-end.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/FiratGoldApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/api/UserResource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/domain/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/domain/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/repository/RoleRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/security/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/service/JwtService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/service/UserServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/java/filter/CustomAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/firat-gold-back-end/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_sun_activation_jakarta_activation_2_0_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_sun_mail_jakarta_mail_2_0_1.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_eclipse_angus_jakarta_mail_2_0_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_mapstruct_mapstruct_1_5_5_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_mapstruct_mapstruct_processor_1_5_5_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_projectlombok_lombok_1_18_30.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Maven__org_projectlombok_lombok_1_18_28.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_mail_3_2_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_spring_context_support_6_1_5.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/firat-gold-backend.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/FiratGoldApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/controller/ProductController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/controller/UserController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/dto/AuthResponseDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/dto/LoginDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/dto/LoginUserDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/dto/UserDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/entity/Product.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/entity/Role.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/entity/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/repository/ProductRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/repository/RoleRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/repository/UserRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/responses/LoginResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/service/ProductService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/service/UserService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/service/UserServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/com/gold/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/com/gold/dto/AuthResponseDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/com/gold/entity/Product.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/com/gold/repository/ProductRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/com/gold/repository/RoleRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/com/gold/responses/LoginResponse.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/classes/com/gold/service/ProductService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-backend/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/.eslintcache" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/.eslintcache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/1.pack" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/1.pack" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/2.pack" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/2.pack" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/3.pack" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/3.pack" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/4.pack" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/4.pack" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/8.pack" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/8.pack" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/index.pack" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/index.pack" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/index.pack.old" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/node_modules/.cache/default-development/index.pack.old" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/firat-gold-ui/src/pages/Login.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/firat-gold-ui/src/pages/Login.jsx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="useMavenConfig" value="true" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="30q65tUPKCPZd4cFEusrbdplsSE" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Furkan/Desktop/firat-gold/firat-gold-back-end/src/main/resources&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.projectsettings.compiler.javacompiler&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Furkan\Desktop\firat-gold\firat-gold-back-end\src\main\resources" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Furkan\Desktop\firat-gold\project\firat-gold-backend" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.example" />
+      <recent name="com.gold.service" />
+      <recent name="com.gold.controller" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="StartProject" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="17" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="com.gold.FiratGoldApplication" />
+      <module name="firat-gold-back-end" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ed353de6-4678-44a2-93ea-a58167273d86" name="Changes" comment="" />
+      <created>1754342577641</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754342577641</updated>
+    </task>
+    <task id="LOCAL-00001" summary="bestsellerpdate">
+      <created>1755552696934</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755552696934</updated>
+    </task>
+    <task id="LOCAL-00002" summary="backend updated">
+      <created>1755992912172</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1755992912172</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="bestsellerpdate" />
+    <MESSAGE value="backend updated" />
+    <option name="LAST_COMMIT_MESSAGE" value="backend updated" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/firat-gold-backend/src/main/java/com/gold/controller/UserController.java</url>
+          <line>24</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/api/UserResource.java</url>
+          <line>30</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/api/UserResource.java</url>
+          <line>31</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/api/UserResource.java</url>
+          <line>42</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/firat-gold-back-end/src/main/java/com/gold/api/UserResource.java</url>
+          <line>44</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

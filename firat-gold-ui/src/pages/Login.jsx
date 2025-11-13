@@ -22,8 +22,8 @@ export default function Login() {
       }
       try {
         const response = await axios.post(
-          "http://localhost:8080/api/auth/login",
-          { username: email, password } // backend UserService.username bazlı
+          "http://localhost:8080/api/user/login",
+          {email, password } // backend UserService.username bazlı
         );
 
         const { token } = response.data;
@@ -45,7 +45,7 @@ export default function Login() {
       }
       try {
         const response = await axios.post(
-          "http://localhost:8080/api/auth/register",
+          "http://localhost:8080/api/user/save",
           { username: name, email, password, role: "CUSTOMER" } // backend DTO uyumlu
         );
         toast.success("Kayıt başarılı! Giriş yapabilirsiniz.");

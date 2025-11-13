@@ -1,8 +1,0 @@
-com\gold\Main.class
-com\gold\service\ProductService.class
-com\gold\entity\Product.class
-com\gold\dto\AuthResponseDto.class
-com\gold\repository\RoleRepository.class
-com\gold\entity\Role.class
-com\gold\repository\ProductRepository.class
-com\gold\responses\LoginResponse.class

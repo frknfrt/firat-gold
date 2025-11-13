@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/firat-gold.iml" filepath="$PROJECT_DIR$/.idea/firat-gold.iml" />
+      <module fileurl="file://$PROJECT_DIR$/firat-gold-back-end/firat-gold-back-end.iml" filepath="$PROJECT_DIR$/firat-gold-back-end/firat-gold-back-end.iml" />
       <module fileurl="file://$PROJECT_DIR$/firat-gold-backend/firat-gold-backend.iml" filepath="$PROJECT_DIR$/firat-gold-backend/firat-gold-backend.iml" />
     </modules>
   </component>
